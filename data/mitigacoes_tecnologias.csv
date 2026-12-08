@@ -1,0 +1,5 @@
+ID_Mitigacao,ID_Revolucao,Tecnologia_Solucao,Tipo_Mitigacao,Mecanismo_Aplicacao,Efeito_Teorico_Mitigacao,Limitacoes_Escala
+M1,1,Leis Sanitarias e Controle de Fumaca,Regulatoria,Limites locais de queima de carvao em areas urbanas,Contencao parcial da poluicao atmosferica local,Nao reduziu o consumo total de carvao
+M2,2,Tratamento de Efluentes e Catalisadores,Tecnologica e Regulatoria,Filtros industriais e limites de emissoes quimicas em rios,Reducao de contaminacao hidrica pontual e chuvas acidas,Alta dependencia continua de combustiveis fosseis
+M3,3,Impostos de Carbono e Energias Renovaveis,Economica e Energetica,Precificacao de emissoes e expansao solar/eolica/reciclagem,Desaceleracao relativa da intensidade de carbono por PIB,Crescimento do lixo eletronico e demanda energetica global
+M4,4,Economia Circular e Smart Grids com IA,Sistemica e Digital,Otimizacao energetica em tempo real e reciclagem de metais criticos,Transicao rumo a neutralidade de carbono e menor extracao primaria,Pegada energetica crescente de data centers e mineracao de litio/cobalto

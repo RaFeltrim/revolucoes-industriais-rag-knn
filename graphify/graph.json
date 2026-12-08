@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "schema_version": "2.0.0",
+    "graph_type": "graphify_knowledge_graph",
+    "repository": "revolucoes-industriais-rag-knn",
+    "description": "Comprehensive knowledge graph connecting industrial revolutions, climate dossiers, data pipelines, curricula, and Microsoft AI Foundry & certification ecosystems.",
+    "generated_at": "2026-03-30T00:00:00Z",
+    "total_nodes": 34,
+    "total_edges": 47,
+    "total_clusters": 5
+  },
+  "clusters": [
+    {
+      "id": "cluster_historical_climate",
+      "label": "Historical & Climate Foundations",
+      "description": "Historical techno-economic cycles, carbon budget analyses, and cross-disciplinary impact syntheses."
+    },
+    {
+      "id": "cluster_data_analytics",
+      "label": "Data Processing & Analytics",
+      "description": "Comparative normalized matrices, KNN clustering pipelines, and retrieval-augmented generation architectures."
+    },
+    {
+      "id": "cluster_academic_curriculum",
+      "label": "Curricular & Pedagogical Alignment",
+      "description": "IFSP BES curriculum, global benchmark mappings, and sustainability/green software competencies."
+    },
+    {
+      "id": "cluster_ms_certifications",
+      "label": "Microsoft AI Professional Certifications",
+      "description": "Role-based credentialing path spanning agentic development, orchestration, architecture, and governance."
+    },
+    {
+      "id": "cluster_azure_foundry_ecosystem",
+      "label": "Azure AI Foundry & Agent Platforms",
+      "description": "Enterprise infrastructure, agentic protocols, Copilot Studio, and responsible AI guardrails."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "repo_core",
+      "label": "revolucoes-industriais-rag-knn",
+      "type": "repository",
+      "domain": "systems_integration",
+      "cluster_id": "cluster_data_analytics",
+      "path": "."
+    },
+    {
+      "id": "doc_dossie_consolidado",
+      "label": "Dossie_Consolidado_Revolucoes_Clima_Curriculos",
+      "type": "document",
+      "domain": "cross_disciplinary_synthesis",
+      "cluster_id": "cluster_historical_climate",
+      "path": "docs/Dossie_Consolidado_Revolucoes_Clima_Curriculos.md"
+    },
+    {
+      "id": "data_matriz_comparativa",
+      "label": "matriz_comparativa_knn.csv",
+      "type": "dataset",
+      "domain": "quantitative_metrics",
+      "cluster_id": "cluster_data_analytics",
+      "path": "data/matriz_comparativa_knn.csv"
+    },
+    {
+      "id": "code_rag_pipeline",
+      "label": "rag_pipeline.py",
+      "type": "code",
+      "domain": "retrieval_augmented_generation",
+      "cluster_id": "cluster_data_analytics",
+      "path": "src/rag_pipeline.py"
+    },
+    {
+      "id": "code_knn_clustering",
+      "label": "knn_clustering.py",
+      "type": "code",
+      "domain": "machine_learning",
+      "cluster_id": "cluster_data_analytics",
+      "path": "src/knn_clustering.py"
+    },
+    {
+      "id": "curriculo_ifsp_bes",
+      "label": "IFSP_BES_Curriculo",
+      "type": "curriculum",
+      "domain": "software_engineering_education",
+      "cluster_id": "cluster_academic_curriculum",
+      "reference": "curricula/IFSP_BES_Curriculo.md"
+    },
+    {
+      "id": "cert_ab620",
+      "label": "AB-620: AI Agents Developer",
+      "type": "certification",
+      "domain": "agentic_development",
+      "cluster_id": "cluster_ms_certifications",
+      "reference": "credentials/AB-620"
+    },
+    {
+      "id": "cert_ab650",
+      "label": "AB-650: AI Governance and Administration",
+      "type": "certification",
+      "domain": "ai_governance",
+      "cluster_id": "cluster_ms_certifications",
+      "reference": "credentials/AB-650"
+    },
+    {
+      "id": "cert_ab731",
+      "label": "AB-731: AI Transformation Leader",
+      "type": "certification",
+      "domain": "executive_strategy",
+      "cluster_id": "cluster_ms_certifications",
+      "reference": "credentials/AB-731"
+    },
+    {
+      "id": "cert_ai500",
+      "label": "AI-500: Multi-Agent Orchestration Specialist",
+      "type": "certification",
+      "domain": "multi_agent_systems",
+      "cluster_id": "cluster_ms_certifications",
+      "reference": "credentials/AI-500"
+    },
+    {
+      "id": "cert_ab100_ai100",
+      "label": "AB-100 / AI-100: AI Enterprise Architect",
+      "type": "certification",
+      "domain": "systems_architecture",
+      "cluster_id": "cluster_ms_certifications",
+      "reference": "credentials/AB-100_AI-100"
+    },
+    {
+      "id": "platform_azure_ai_foundry",
+      "label": "Azure_AI_Foundry",
+      "type": "platform",
+      "domain": "cloud_ai_infrastructure",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "platforms/Azure_AI_Foundry"
+    },
+    {
+      "id": "platform_copilot_studio",
+      "label": "Copilot_Studio",
+      "type": "platform",
+      "domain": "conversational_ai_builder",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "platforms/Copilot_Studio"
+    },
+    {
+      "id": "protocol_mcp",
+      "label": "MCP_Protocol",
+      "type": "protocol",
+      "domain": "context_and_tool_interop",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "protocols/MCP_Protocol"
+    },
+    {
+      "id": "protocol_a2a",
+      "label": "Agent2Agent_Protocol",
+      "type": "protocol",
+      "domain": "agentic_choreography",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "protocols/Agent2Agent_Protocol"
+    },
+    {
+      "id": "gov_responsible_ai",
+      "label": "Responsible_AI_Governance",
+      "type": "framework",
+      "domain": "ai_safety_and_ethics",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "governance/Responsible_AI_Governance"
+    },
+    {
+      "id": "concept_four_revolutions",
+      "label": "Four Industrial Revolutions",
+      "type": "concept",
+      "domain": "techno_economic_paradigms",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "concepts/Four_Industrial_Revolutions"
+    },
+    {
+      "id": "concept_climate_trajectory",
+      "label": "Climate Forcing & Carbon Budget",
+      "type": "concept",
+      "domain": "climatology",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "concepts/Climate_Forcing_Carbon_Budget"
+    },
+    {
+      "id": "concept_green_software",
+      "label": "Green Software Engineering",
+      "type": "concept",
+      "domain": "sustainable_computing",
+      "cluster_id": "cluster_academic_curriculum",
+      "reference": "concepts/Green_Software_Engineering"
+    },
+    {
+      "id": "data_recursos_revolucoes",
+      "label": "recursos_revolucoes.csv",
+      "type": "dataset",
+      "domain": "industrial_ecology",
+      "cluster_id": "cluster_data_analytics",
+      "path": "data/recursos_revolucoes.csv"
+    },
+    {
+      "id": "doc_sintese_historica",
+      "label": "sintese_historica_impactos.md",
+      "type": "document",
+      "domain": "environmental_history",
+      "cluster_id": "cluster_historical_climate",
+      "path": "docs/sintese_historica_impactos.md"
+    },
+    {
+      "id": "doc_comparativo_global",
+      "label": "comparacao_engenharia_software_ifsp_vs_global.md",
+      "type": "document",
+      "domain": "international_benchmarks",
+      "cluster_id": "cluster_academic_curriculum",
+      "path": "comparacao_curriculos/comparacao_engenharia_software_ifsp_vs_global.md"
+    },
+    {
+      "id": "data_mitigacoes_tecnologias",
+      "label": "mitigacoes_tecnologias.csv",
+      "type": "dataset",
+      "domain": "climate_mitigation_data",
+      "cluster_id": "cluster_data_analytics",
+      "path": "data/mitigacoes_tecnologias.csv"
+    },
+    {
+      "id": "paper_friedlingstein_2026",
+      "label": "Friedlingstein et al. (2026) - Global Carbon Budget",
+      "type": "paper",
+      "domain": "carbon_budget",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "papers/Friedlingstein_2026.pdf"
+    },
+    {
+      "id": "paper_krausmann_2009",
+      "label": "Krausmann et al. (2009) - Global Material Flows",
+      "type": "paper",
+      "domain": "socioecological_metabolism",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "papers/Krausmann_2009.pdf"
+    },
+    {
+      "id": "paper_steffen_2015",
+      "label": "Steffen et al. (2015) - Planetary Boundaries",
+      "type": "paper",
+      "domain": "earth_system_science",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "papers/Steffen_2015.pdf"
+    },
+    {
+      "id": "paper_watari_sovacool_2020",
+      "label": "Watari & Sovacool (2020) - Mineral Constraints in Energy Transition",
+      "type": "paper",
+      "domain": "energy_transitions",
+      "cluster_id": "cluster_historical_climate",
+      "reference": "papers/Watari_Sovacool_2020.pdf"
+    },
+    {
+      "id": "doc_guia_infraestrutura_modelos_leves",
+      "label": "guia_infraestrutura_modelos_leves.md",
+      "type": "document",
+      "domain": "lightweight_infrastructure",
+      "cluster_id": "cluster_data_analytics",
+      "path": "docs/Guia_Infraestrutura_Modelos_Leves_Cloud_GPU_e_Metricas.md"
+    },
+    {
+      "id": "tech_gguf_llamacpp",
+      "label": "GGUF Quantization & llama.cpp",
+      "type": "technology",
+      "domain": "efficient_inference",
+      "cluster_id": "cluster_data_analytics",
+      "reference": "technologies/GGUF_llamacpp"
+    },
+    {
+      "id": "tech_zim_compression",
+      "label": "ZIM Offline Compression Archive",
+      "type": "technology",
+      "domain": "offline_knowledge_storage",
+      "cluster_id": "cluster_data_analytics",
+      "reference": "technologies/ZIM_compression"
+    },
+    {
+      "id": "tech_open_webui_cli",
+      "label": "Open WebUI & CLI Gateway",
+      "type": "platform",
+      "domain": "interface_gateway",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "platforms/Open_WebUI_CLI"
+    },
+    {
+      "id": "infra_cloud_gpu_leasing",
+      "label": "Cloud GPU Leasing Infrastructure",
+      "type": "infrastructure",
+      "domain": "cloud_compute_provisioning",
+      "cluster_id": "cluster_azure_foundry_ecosystem",
+      "reference": "infrastructure/Cloud_GPU_Leasing"
+    },
+    {
+      "id": "metrics_rag_knn_accuracy",
+      "label": "RAG + KNN Evaluation Metrics",
+      "type": "metrics",
+      "domain": "quantitative_evaluation",
+      "cluster_id": "cluster_data_analytics",
+      "reference": "metrics/RAG_KNN_Accuracy"
+    },
+    {
+      "id": "governance_apoo_usp_gold_standard",
+      "label": "APOO-USP GitHub Gold Standard Hygiene",
+      "type": "framework",
+      "domain": "repository_hygiene_and_governance",
+      "cluster_id": "cluster_academic_curriculum",
+      "reference": "governance/APOO_USP_Gold_Standard"
+    }
+  ],
+  "edges": [
+    {
+      "source": "repo_core",
+      "target": "code_rag_pipeline",
+      "relation": "depends_on",
+      "weight": 1.0
+    },
+    {
+      "source": "repo_core",
+      "target": "code_knn_clustering",
+      "relation": "depends_on",
+      "weight": 1.0
+    },
+    {
+      "source": "data_recursos_revolucoes",
+      "target": "data_matriz_comparativa",
+      "relation": "depends_on",
+      "weight": 0.9
+    },
+    {
+      "source": "data_matriz_comparativa",
+      "target": "code_knn_clustering",
+      "relation": "depends_on",
+      "weight": 0.95
+    },
+    {
+      "source": "code_knn_clustering",
+      "target": "code_rag_pipeline",
+      "relation": "feeds_rag",
+      "weight": 0.9
+    },
+    {
+      "source": "doc_dossie_consolidado",
+      "target": "code_rag_pipeline",
+      "relation": "feeds_rag",
+      "weight": 1.0
+    },
+    {
+      "source": "doc_sintese_historica",
+      "target": "doc_dossie_consolidado",
+      "relation": "depends_on",
+      "weight": 0.85
+    },
+    {
+      "source": "concept_four_revolutions",
+      "target": "concept_climate_trajectory",
+      "relation": "evaluates",
+      "weight": 0.9
+    },
+    {
+      "source": "curriculo_ifsp_bes",
+      "target": "doc_comparativo_global",
+      "relation": "evaluates",
+      "weight": 0.85
+    },
+    {
+      "source": "doc_comparativo_global",
+      "target": "doc_dossie_consolidado",
+      "relation": "depends_on",
+      "weight": 0.85
+    },
+    {
+      "source": "curriculo_ifsp_bes",
+      "target": "concept_green_software",
+      "relation": "maps_to_curriculum",
+      "weight": 0.9
+    },
+    {
+      "source": "curriculo_ifsp_bes",
+      "target": "cert_ab620",
+      "relation": "maps_to_curriculum",
+      "weight": 0.8
+    },
+    {
+      "source": "cert_ab620",
+      "target": "platform_azure_ai_foundry",
+      "relation": "orchestrates",
+      "weight": 0.95
+    },
+    {
+      "source": "cert_ab620",
+      "target": "protocol_mcp",
+      "relation": "orchestrates",
+      "weight": 0.9
+    },
+    {
+      "source": "cert_ai500",
+      "target": "protocol_a2a",
+      "relation": "orchestrates",
+      "weight": 0.95
+    },
+    {
+      "source": "cert_ai500",
+      "target": "cert_ab620",
+      "relation": "depends_on",
+      "weight": 0.85
+    },
+    {
+      "source": "cert_ab100_ai100",
+      "target": "platform_azure_ai_foundry",
+      "relation": "orchestrates",
+      "weight": 0.95
+    },
+    {
+      "source": "cert_ab731",
+      "target": "cert_ab100_ai100",
+      "relation": "evaluates",
+      "weight": 0.85
+    },
+    {
+      "source": "cert_ab650",
+      "target": "gov_responsible_ai",
+      "relation": "governs",
+      "weight": 0.95
+    },
+    {
+      "source": "gov_responsible_ai",
+      "target": "platform_azure_ai_foundry",
+      "relation": "governs",
+      "weight": 0.95
+    },
+    {
+      "source": "gov_responsible_ai",
+      "target": "platform_copilot_studio",
+      "relation": "governs",
+      "weight": 0.9
+    },
+    {
+      "source": "gov_responsible_ai",
+      "target": "concept_green_software",
+      "relation": "governs",
+      "weight": 0.8
+    },
+    {
+      "source": "platform_azure_ai_foundry",
+      "target": "platform_copilot_studio",
+      "relation": "orchestrates",
+      "weight": 0.9
+    },
+    {
+      "source": "platform_azure_ai_foundry",
+      "target": "protocol_mcp",
+      "relation": "depends_on",
+      "weight": 0.85
+    },
+    {
+      "source": "platform_azure_ai_foundry",
+      "target": "protocol_a2a",
+      "relation": "orchestrates",
+      "weight": 0.85
+    },
+    {
+      "source": "code_rag_pipeline",
+      "target": "protocol_mcp",
+      "relation": "depends_on",
+      "weight": 0.9
+    },
+    {
+      "source": "code_rag_pipeline",
+      "target": "platform_azure_ai_foundry",
+      "relation": "depends_on",
+      "weight": 0.9
+    },
+    {
+      "source": "protocol_mcp",
+      "target": "protocol_a2a",
+      "relation": "orchestrates",
+      "weight": 0.8
+    },
+    {
+      "source": "data_mitigacoes_tecnologias",
+      "target": "data_matriz_comparativa",
+      "relation": "depends_on",
+      "weight": 0.9
+    },
+    {
+      "source": "data_mitigacoes_tecnologias",
+      "target": "code_rag_pipeline",
+      "relation": "feeds_rag",
+      "weight": 0.9
+    },
+    {
+      "source": "paper_friedlingstein_2026",
+      "target": "concept_climate_trajectory",
+      "relation": "evaluates",
+      "weight": 0.95
+    },
+    {
+      "source": "paper_friedlingstein_2026",
+      "target": "doc_dossie_consolidado",
+      "relation": "feeds_rag",
+      "weight": 0.95
+    },
+    {
+      "source": "paper_krausmann_2009",
+      "target": "concept_four_revolutions",
+      "relation": "evaluates",
+      "weight": 0.9
+    },
+    {
+      "source": "paper_krausmann_2009",
+      "target": "doc_dossie_consolidado",
+      "relation": "feeds_rag",
+      "weight": 0.9
+    },
+    {
+      "source": "paper_steffen_2015",
+      "target": "concept_climate_trajectory",
+      "relation": "evaluates",
+      "weight": 0.95
+    },
+    {
+      "source": "paper_watari_sovacool_2020",
+      "target": "concept_green_software",
+      "relation": "evaluates",
+      "weight": 0.9
+    },
+    {
+      "source": "doc_guia_infraestrutura_modelos_leves",
+      "target": "tech_gguf_llamacpp",
+      "relation": "evaluates",
+      "weight": 0.95
+    },
+    {
+      "source": "doc_guia_infraestrutura_modelos_leves",
+      "target": "tech_zim_compression",
+      "relation": "evaluates",
+      "weight": 0.9
+    },
+    {
+      "source": "doc_guia_infraestrutura_modelos_leves",
+      "target": "tech_open_webui_cli",
+      "relation": "orchestrates",
+      "weight": 0.9
+    },
+    {
+      "source": "infra_cloud_gpu_leasing",
+      "target": "tech_gguf_llamacpp",
+      "relation": "orchestrates",
+      "weight": 0.85
+    },
+    {
+      "source": "metrics_rag_knn_accuracy",
+      "target": "code_rag_pipeline",
+      "relation": "evaluates",
+      "weight": 0.95
+    },
+    {
+      "source": "metrics_rag_knn_accuracy",
+      "target": "code_knn_clustering",
+      "relation": "evaluates",
+      "weight": 0.95
+    },
+    {
+      "source": "governance_apoo_usp_gold_standard",
+      "target": "repo_core",
+      "relation": "governs",
+      "weight": 0.95
+    },
+    {
+      "source": "governance_apoo_usp_gold_standard",
+      "target": "curriculo_ifsp_bes",
+      "relation": "maps_to_curriculum",
+      "weight": 0.9
+    },
+    {
+      "source": "tech_gguf_llamacpp",
+      "target": "concept_green_software",
+      "relation": "evaluates",
+      "weight": 0.9
+    },
+    {
+      "source": "tech_open_webui_cli",
+      "target": "code_rag_pipeline",
+      "relation": "depends_on",
+      "weight": 0.9
+    },
+    {
+      "source": "doc_guia_infraestrutura_modelos_leves",
+      "target": "doc_dossie_consolidado",
+      "relation": "depends_on",
+      "weight": 0.85
+    }
+  ]
+}

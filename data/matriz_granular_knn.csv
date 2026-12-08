@@ -1,0 +1,21 @@
+ID_Subperiodo,ID_Revolucao,Periodo,Revolucao,Indice_Extracao_Mineral,Intensidade_Energetica_Relativa,Emissao_Per_Capita_Relativa,Indice_Mitigacao_Aplicada
+1,1,1760-1776,1a Revolucao Industrial,18,22,12,10
+2,1,1776-1792,1a Revolucao Industrial,21,26,15,12
+3,1,1792-1808,1a Revolucao Industrial,25,30,18,15
+4,1,1808-1824,1a Revolucao Industrial,29,34,21,17
+5,1,1824-1840,1a Revolucao Industrial,32,38,24,21
+6,2,1870-1879,2a Revolucao Industrial,46,56,43,28
+7,2,1879-1888,2a Revolucao Industrial,50,60,47,31
+8,2,1888-1897,2a Revolucao Industrial,55,65,52,35
+9,2,1897-1906,2a Revolucao Industrial,60,70,57,39
+10,2,1906-1914,2a Revolucao Industrial,64,74,61,42
+11,3,1950-1960,3a Revolucao Industrial,70,75,78,52
+12,3,1960-1970,3a Revolucao Industrial,74,79,83,57
+13,3,1970-1980,3a Revolucao Industrial,78,82,88,62
+14,3,1980-1990,3a Revolucao Industrial,82,85,92,67
+15,3,1990-2000,3a Revolucao Industrial,86,89,96,72
+16,4,2000-2005,4a Revolucao Industrial,90,78,74,77
+17,4,2005-2010,4a Revolucao Industrial,92,76,72,80
+18,4,2010-2015,4a Revolucao Industrial,95,74,70,84
+19,4,2015-2020,4a Revolucao Industrial,97,72,68,88
+20,4,2020-2026,4a Revolucao Industrial,99,70,66,91
