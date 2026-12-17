@@ -2,6 +2,8 @@
 
 Repositório estruturado para organizar, modelar e analisar o consumo de recursos naturais, os impactos ambientais e as tecnologias de mitigação ao longo das quatro Revoluções Industriais, combinando tabelas relacionais, análise de vizinhança/clusterização (KNN e K-Means) e recuperação de contexto via RAG (Retrieval-Augmented Generation) baseado em TF-IDF.
 
+> **Nota:** implementação, dados e anotações próprios do autor. A governança de repositório segue um padrão próprio inspirado na disciplina APOO-USP; este repositório não contém material da disciplina (slides, enunciados ou provas) nem representa vínculo oficial com a USP.
+
 ## Sumário
 
 - [Objetivo](#objetivo)
